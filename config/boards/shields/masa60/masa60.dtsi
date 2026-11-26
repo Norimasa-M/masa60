@@ -1,9 +1,14 @@
 #include <dt-bindings/zmk/matrix_transform.h>
+#include "masa60-layouts.dtsi"
+
+
+
 
 / {
     chosen {
-        zmk,kscan = &kscan0;
-		zmk,matrix_transform = &default_transform;
+        //zmk,kscan = &kscan0;
+		// zmk,matrix_transform = &default_transform;
+        zmk,physical-layout = &physical_layout0;
     };
 
     default_transform: keymap_transform_0 {
@@ -56,4 +61,9 @@
             , <&xiao_d 7 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
             ;                
     };
+};
+
+&physical_layout0 {
+    kscan = <&kscan0>;
+    transform = <&default_transform>;
 };

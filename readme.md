@@ -1,0 +1,1 @@
+soft off, sleep timeout
